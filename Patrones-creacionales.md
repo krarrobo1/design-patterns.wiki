@@ -1,6 +1,6 @@
 Los patrones creacionales proporcionan varios mecanismos de creación de objetos que incrementan la flexibilidad y la reutilización del código existente.
 
-### Patrón Factory 
+# Patrón Factory 
 
 Este patrón proporciona una interfaz para la creación de objetos en una superclase, mientras permite a las subclases alterar el tipo de objetos que se crearán:
 
@@ -27,7 +27,7 @@ En este caso si le decimos a ErrorFactory que necesitamos un error de tipo 'notf
 
 Para ver la implementación completa puedes revisar el archivo: ***[factory.py](https://github.com/krarrobo1/design-patterns/blob/master/creacionales/factory.py)***  en el repositorio.
 
-## Patrón prototype
+# Patrón prototype
 
 Este patrón nos permite copiar objetos existentes sin que el código dependa de sus clases.
 
