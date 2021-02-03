@@ -1,6 +1,6 @@
 Estos patrones explican cómo ensamblar objetos y clases en estructuras más grandes, mientras se mantiene la flexibilidad y eficiencia de la estructura.
 
-## Patrón Adapter
+# Patrón Adapter
 
 Adapter es un patrón de diseño estructural que permite la colaboración entre objetos con interfaces incompatibles.
 
@@ -63,9 +63,9 @@ class ApiAdapter {
     }
 };
 ```
-Para ver la implementación completa puedes revisar el archivo: ***[prototype.js](https://github.com/krarrobo1/design-patterns/blob/master/estructurales/adapter.js)***  en el repositorio.
+Para ver la implementación completa puedes revisar el archivo: ***[adapter.js](https://github.com/krarrobo1/design-patterns/blob/master/estructurales/adapter.js)***  en el repositorio.
 
-## Patrón Facade
+# Patrón Facade
 
 El patrón Facade disminuye la complejidad general de la aplicación, al mismo tiempo que ayuda a mover dependencias no deseadas a un solo lugar.
 
@@ -128,4 +128,4 @@ class Facturacion:
         pass
 ```
 
-Para ver la implementación completa puedes revisar el archivo: ***[prototype.js](https://github.com/krarrobo1/design-patterns/blob/master/estructurales/facade.py)***  en el repositorio.
+Para ver la implementación completa puedes revisar el archivo: ***[facade.py](https://github.com/krarrobo1/design-patterns/blob/master/estructurales/facade.py)***  en el repositorio.
