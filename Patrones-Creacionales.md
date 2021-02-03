@@ -25,7 +25,7 @@ En este caso si le decimos a ErrorFactory que necesitamos un error de tipo 'notf
 			print(self.message)
 			return
 
-Para ver la implementación completa puedes revisar el archivo: ***python/factory.py***  en el repositorio.
+Para ver la implementación completa puedes revisar el archivo: ***[factory.py](https://github.com/krarrobo1/design-patterns/blob/master/creacionales/factory.py)***  en el repositorio.
 
 ## Patrón prototype
 
@@ -52,4 +52,4 @@ En este caso hemos creado el objeto camioneta con sus respectivos metodos.
 
 Mediante el método `Object.create` podemos clonar instancias de ese objeto de manera fácil en Javascript. Y también nos permite cambiar o crear nuevos atributos sin afectar al objeto original.
 
-Para ver la implementación completa puedes revisar el archivo: ***javascript/prototype.js***  en el repositorio.
+Para ver la implementación completa puedes revisar el archivo: ***[prototype.js](https://github.com/krarrobo1/design-patterns/blob/master/creacionales/prototype.js)***  en el repositorio.
