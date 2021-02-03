@@ -24,7 +24,7 @@ Emitter.emit('comandoDeVozApagado', 'dormitorio');
 ```
 Para ver la implementación completa puedes revisar el archivo: ***[mediador.js](https://github.com/krarrobo1/design-patterns/blob/master/comportamiento/mediador.js)***  en el repositorio.
 
-# Patron comando
+# Patron command
 
 Command es un patrón de diseño de comportamiento que convierte solicitudes u operaciones simples en objetos.
 
