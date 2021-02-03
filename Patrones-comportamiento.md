@@ -24,7 +24,7 @@ Emitter.emit('comandoDeVozApagado', 'dormitorio');
 ```
 Para ver la implementación completa puedes revisar el archivo: ***[mediador.js](https://github.com/krarrobo1/design-patterns/blob/master/comportamiento/mediador.js)***  en el repositorio.
 
-# Patron command
+# Patrón Command
 
 Command es un patrón de diseño de comportamiento que convierte solicitudes u operaciones simples en objetos.
 
@@ -100,5 +100,6 @@ if __name__ == '__main__':
     calculadora.set_on_start(ComandoCalculoComplejo(calculador))
     calculadora.set_on_finish(ComandoImprimir("La respuesta esta en tu corazon ...."))
     calculadora.realizar_calculos()
-    
+```
+
 Para ver la implementación completa puedes revisar el archivo: ***[command.py](https://github.com/krarrobo1/design-patterns/blob/master/comportamiento/command.py)***  en el repositorio.
