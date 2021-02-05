@@ -2,7 +2,7 @@ Estos patrones tratan con algoritmos y la asignación de responsabilidades entre
 
 # Patrón Mediator
 
-Mediator es un patrón de diseño de comportamiento que te permite reducir las dependencias caóticas entre objetos. El patrón restringe las comunicaciones directas entre los objetos, forzándolos a colaborar únicamente a través de un objeto mediador.
+Permite reducir las dependencias caóticas entre objetos. El patrón restringe las comunicaciones directas entre los objetos, forzándolos a colaborar únicamente a través de un objeto mediador.
 
 **Ejemplo:**
 
