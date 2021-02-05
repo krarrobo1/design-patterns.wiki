@@ -2,7 +2,8 @@ Los patrones creacionales proporcionan varios mecanismos de creación de objetos
 
 # Patrón Factory 
 
-Este patrón proporciona una interfaz para la creación de objetos en una superclase, mientras permite a las subclases alterar el tipo de objetos que se crearán:
+Este patrón proporciona una interfaz para la creación de objetos en una superclase, mientras permite a las subclases alterar el tipo de objetos que se crearán.
+
 
 **Ejemplo:**
 
