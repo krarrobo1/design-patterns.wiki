@@ -7,7 +7,7 @@ Este patrón proporciona una interfaz para la creación de objetos en una superc
 **Ejemplo:**
 
 Queremos crear una fabrica de errores de manera en la cúal se pueda instanciar un error de acuerdo al tipo de error que le pidamos.
-
+# Error factory
     class ErrorFactory():
 	    @staticmethod
 		def get_error(type):
@@ -18,7 +18,14 @@ Queremos crear una fabrica de errores de manera en la cúal se pueda instanciar 
 
 En este caso si le decimos a ErrorFactory que necesitamos un error de tipo 'notfound' nos devolverá una instancia del siguiente error:
 
-    class  NotFoundError(IError):
+# Interfaz Error
+class IError(metaclass=ABCMeta):
+    @abstractstaticmethod
+    def print_message():
+        """ implementation """
+
+# Implementacion de IError
+class  NotFoundError(IError):
 	    def __init__(self):
 		    self.message = "Resource not found!"
 		def print_message(self):
