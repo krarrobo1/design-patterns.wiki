@@ -10,3 +10,12 @@ Hoy en día existen un sin numero de patrones de diseño, debido a la necesidad 
 (3) **De comportamiento:** para organizar de mejor manera el comportamiento de los objetos.
 
 Acontinuación detallaremos cada uno de ellos junto con ejemplos de los patrones más comunes en su categoría
+
+***
+
+## Video Explicativo:
+
+Haga clic en la imagen para ir al video explicativo.
+
+[![Click para ver el video](https://img.youtube.com/vi/6L5AiO8aFfs/0.jpg)](https://www.youtube.com/watch?v=6L5AiO8aFfs)
+
